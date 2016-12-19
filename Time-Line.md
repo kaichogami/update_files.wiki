@@ -7,11 +7,11 @@ The final phase involves writing examples, finalizing documentation, updating TO
 
 ###Timeline
 
-#####1st Feb - 8th Feb
+####1st Feb - 8th Feb
 Discussion with community about the library to use for integration.
 
 ####9th Feb - 28th Feb
-Write the skeleton/structure for classes such as `NeuralNetwork`, `WordtoVec`, `LogisticRegression` etc. This time will be used for drawing up the API and make it similar to processing API.
+Write the skeleton/structure for classes such as `NeuralNetwork`, `WordtoVec`, `LogisticRegression` etc. This time will be used for drawing up the API and make it similar to Processing API.
 
 ####1st March - 8th April
 Functions, inner classes for the above structure will be written in this period. These functions will call the core ML library functions to do most of the job. However this will lessen the power/ability to customize our function by trading for simplicity.
@@ -22,7 +22,7 @@ Third phase begins. Fix tests, write documentation. This will also serve as a bu
 ####24th April - 31st May
 I will write basic, intermediate examples that uses the wrapper library. Further I plan to
 write tutorials explaining the basics of machine learning by implementing algorithms from scratch and use
-processing for visualization.
+Processing for visualization.
 
 
 Finally, I would like my mentor to be Daniel Shiffman, if possible, as he was working for the same [idea](https://github.com/shiffman/Machine-Learning-Processing) in the summer.

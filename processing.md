@@ -9,8 +9,8 @@ My aim for the project is to create a wrapper around a core ML library to be use
 
 ###How will you do it
 I will be implementing a library which will extend processing capabilities in visualization of
-machine learning practices. I plan to use weka or deeplearning4j as the core library for wrapping. However the use of a 3rd party library is a matter of discussion to list out the pros and cons.
-In my view, deeplearning4j would be more helpful as deeplearning uses are more diverse and powerful than directly applying ML algorithms. Detailed development process is described in development document.
+machine learning practices. I plan to use `weka` or `deeplearning4j` as the core library for wrapping. However the use of a particular third party library is a matter of discussion to list out the pros and cons.
+In my view, `deeplearning4j` would be more helpful as deeplearning uses are more diverse and powerful than directly applying ML algorithms. Detailed development process is described in development document.
 
 ###Why you are qualified for work
 I got started with ML few months back. I wrote few tutorials [here](https://github.com/kaichogami/machine_learning/tree/master/linear_regression).
@@ -20,7 +20,7 @@ This project is in direct interest of study area. Further, a successful integrat
 will help me create tools and tutorials too.
 
 ###The project's  expected results
-Wrapper of weka/deeplearning4j for processing with tutorials on basics of machine learning. Input format
+Wrapper of `weka`/`deeplearning4j` for processing with tutorials on basics of machine learning. Input format
 will be neatly handled by [DataVec](https://deeplearning4j.org/datavec). Therefore one could potentially do
 (python syntax)
 
@@ -34,8 +34,8 @@ Then initialize neural network by
 mlp = neuralnet(n_input, learning rate, nlayers, opt_algo, weight_init)
 # set output and hidden layer parameters
 
-mlp.SetHiddenLayer(hidden_layer_number, activation, output_conn=10% of last year)
-mlp.SetOutput(n_output, activation)
+mlp.SetHiddenLayer(hidden_layer_number, activation, output_conn=10% of last layer)
+mlp.SetOutputLayer(n_output, activation)
 ```
 Finally fit the data for training
 
@@ -61,7 +61,7 @@ def change(i):
 ```
 
 This is an oversimplification of actual code(I use python generally). Note that by wrapping we will limit
-deeplearning4j/weka capabilities to simplify our coding. I am also not planning for apache spark/hadoop
+`deeplearning4j`/`weka` capabilities to simplify our coding. I am also not planning for apache spark/hadoop
 integration in this project.
 
 ###How your project will expand the capabilities of processing

@@ -66,6 +66,9 @@ integration in this project.
 
 ###How your project will expand the capabilities of Processing
 Since its beginning Processing has grown tremendously with its libraries introducing new functionalities to be
-used with its visualizing capabilities. ML integration will complement well with existing Processing
+used with its visualizing capabilities. 
+
+As a software, ML integration will complement well with existing Processing
 libraries, such as signals, video, sound to create professional, educational tools with the learning power
-of neural networks. Learning AI for games, sound classification, video/image classification, gesture recognition, automated car simulation, text classification, NLP.. possibilities are only limited to imagination. 
+of neural networks. Learning AI for games, sound classification, video/image classification, gesture recognition, automated car simulation, text classification, NLP.. possibilities are only limited to imagination.
+                                                            

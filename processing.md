@@ -1,14 +1,14 @@
 ###Introduction and what are you going to do
-Initially made as a first programming language, processing has now become a powerful software as a visualization tool in various disciplines through its vast collection of libraries.
+Initially made as a first programming language, Processing has now become a powerful software as a visualization tool in various disciplines through its vast collection of libraries.
 Machine learning is an emerging field in computer science with wide range of application in areas
 such as data mining, signal filtering, image processing and many more. The main element for any
 machine learning algorithm to work is data. An easy, simple way to represent huge amount of data
 is essential for working with ML and neural networks.
 
-My aim for the project is to create a wrapper around a core ML library to be used in processing. My second goal is to write some basic tutorials/examples of machine learning techniques, which will help new comers to get started.
+My aim for the project is to create a wrapper around a core ML library to be used in Processing. My second goal is to write some basic tutorials/examples of machine learning techniques, which will help new comers to get started.
 
 ###How will you do it
-I will be implementing a library which will extend processing capabilities in visualization of
+I will be implementing a library which will extend Processing capabilities in visualization of
 machine learning practices. I plan to use `weka` or `deeplearning4j` as the core library for wrapping. However the use of a particular third party library is a matter of discussion to list out the pros and cons.
 In my view, `deeplearning4j` would be more helpful as deeplearning uses are more diverse and powerful than directly applying ML algorithms. Detailed development process is described in development document.
 
@@ -16,11 +16,11 @@ In my view, `deeplearning4j` would be more helpful as deeplearning uses are more
 I got started with ML few months back. I wrote few tutorials [here](https://github.com/kaichogami/machine_learning/tree/master/linear_regression).
 My summer project involved using ML library for signal classification. Being a final year student, I
 chose my minor project area as ANN to estimate filter parameters using FLANN(functional link ANN).
-This project is in direct interest of study area. Further, a successful integration of ML with processing
+This project is in direct interest of study area. Further, a successful integration of ML with Processing
 will help me create tools and tutorials too.
 
 ###The project's  expected results
-Wrapper of `weka`/`deeplearning4j` for processing with tutorials on basics of machine learning. Input format
+Wrapper of `weka`/`deeplearning4j` for Processing with tutorials on basics of machine learning. Input format
 will be neatly handled by [DataVec](https://deeplearning4j.org/datavec). Therefore one could potentially do
 (python syntax)
 
@@ -43,7 +43,7 @@ Finally fit the data for training
 mlp.fit(X[:80], y[:80])
 ```
 
-Then use the o/p in processing
+Then use the o/p in Processing
 ```
 out = mlp.output(X[80:])
 out = scalewithbackground(out)
@@ -64,8 +64,8 @@ This is an oversimplification of actual code(I use python generally). Note that 
 `deeplearning4j`/`weka` capabilities to simplify our coding. I am also not planning for apache spark/hadoop
 integration in this project.
 
-###How your project will expand the capabilities of processing
-Since its beginning processing has grown tremendously with its libraries introducing new functionalities to be
-used with processing visualizing capabilities. ML integration will complement well with existing processing
+###How your project will expand the capabilities of Processing
+Since its beginning Processing has grown tremendously with its libraries introducing new functionalities to be
+used with its visualizing capabilities. ML integration will complement well with existing Processing
 libraries, such as signals, video, sound to create professional, educational tools with the learning power
 of neural networks. Learning AI for games, sound classification, video/image classification, gesture recognition, automated car simulation, text classification, NLP.. possibilities are only limited to imagination. 

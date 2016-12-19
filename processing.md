@@ -1,20 +1,16 @@
-### Introduction and what are you going to do
+###Introduction and what are you going to do
 Initially made as a first programming language, processing has now become a powerful software as a visualization tool in various disciplines through its vast collection of libraries.
 Machine learning is an emerging field in computer science with wide range of application in areas
 such as data mining, signal filtering, image processing and many more. The main element for any
 machine learning algorithm to work is data. An easy, simple way to represent huge amount of data
 is essential for working with ML and neural networks.
 
-A deep learning implementation, will bring tremendous power to create tools, such as voice recognition, gesture recognition, games with processing`s visual capabilities! I imagine a beautiful world when art and deep learning
-combines.
-
-The main goal of the project is to integrate a machine learning library. My second goal is to write some basic tutorials/examples of machine learning techniques, which will help new comers to get started.
+My aim for the project is to create a wrapper around a core ML library to be used in processing. My second goal is to write some basic tutorials/examples of machine learning techniques, which will help new comers to get started.
 
 ###How will you do it
 I will be implementing a library which will extend processing capabilities in visualization of
-machine learning practices. I plan to use weka or deeplearning4j as the core library to wrap my
-library. However the use of a 3rd party library is a matter of discussion to list out the pros and cons.
-In my view, deeplearning4j would be more helpful as deeplearning uses are more diverse and powerful than directly applying ML algorithms. Detailed working is described in development document.
+machine learning practices. I plan to use weka or deeplearning4j as the core library for wrapping. However the use of a 3rd party library is a matter of discussion to list out the pros and cons.
+In my view, deeplearning4j would be more helpful as deeplearning uses are more diverse and powerful than directly applying ML algorithms. Detailed development process is described in development document.
 
 ###Why you are qualified for work
 I got started with ML few months back. I wrote few tutorials [here](https://github.com/kaichogami/machine_learning/tree/master/linear_regression).
@@ -23,13 +19,14 @@ chose my minor project area as ANN to estimate filter parameters using FLANN(fun
 This project is in direct interest of study area. Further, a successful integration of ML with processing
 will help me create tools and tutorials too.
 
-###The project`s  expected results
+###The project's  expected results
 Wrapper of weka/deeplearning4j for processing with tutorials on basics of machine learning. Input format
 will be neatly handled by [DataVec](https://deeplearning4j.org/datavec). Therefore one could potentially do
 (python syntax)
 
+
 ```
-X = Datacsv("xyz.csv")
+X, y = Datacsv("xyz.csv")
 ```
 
 Then initialize neural network by
@@ -41,20 +38,24 @@ mlp.SetHiddenLayer(hidden_layer_number, activation, output_conn=10% of last year
 mlp.SetOutput(n_output, activation)
 ```
 Finally fit the data for training
-`mlp.fit(X[:80])`
+
+```
+mlp.fit(X[:80], y[:80])
+```
 
 Then use the o/p in processing
 ```
 out = mlp.output(X[80:])
 out = scalewithbackground(out)
+i = 0
 
 def draw():
-    rect(out[x][0], out[x][1], out[x][2], out[x][3])
-    change(x)
+    rect(out[i][0], out[i][1], out[i][2], out[i][3])
+    change(i)
 
-def change(x):
-    if x < x.length:
-        x += 1
+def change(i):
+    if i < i.length:
+        i += 1
     else:
         noloop()
 ```

@@ -1,28 +1,20 @@
 ### Introduction and what are you going to do
-Initially made as a first programming language, processing has now become a powerful
-software as a visualization tool in various disciplines through its vast collection of
-libraries.
+Initially made as a first programming language, processing has now become a powerful software as a visualization tool in various disciplines through its vast collection of libraries.
 Machine learning is an emerging field in computer science with wide range of application in areas
 such as data mining, signal filtering, image processing and many more. The main element for any
 machine learning algorithm to work is data. An easy, simple way to represent huge amount of data
 is essential for working with ML and neural networks.
 
-A machine learning library especially deep learning implementation, will
-bring tremendous power to create tools, such as voice recognition, gesture recognition,
-games with processing`s visual capabilities! I imagine a beautiful world when art and deep learning
+A deep learning implementation, will bring tremendous power to create tools, such as voice recognition, gesture recognition, games with processing`s visual capabilities! I imagine a beautiful world when art and deep learning
 combines.
 
-Therefore the main goal is to integrate a machine learning library, that helps users to create tools
-using processing functionalities. My second goal is to write some basic tutorials/examples of machine learning
-techniques, which will help new comers to get started.
+The main goal of the project is to integrate a machine learning library. My second goal is to write some basic tutorials/examples of machine learning techniques, which will help new comers to get started.
 
-### how will you do it
+###How will you do it
 I will be implementing a library which will extend processing capabilities in visualization of
 machine learning practices. I plan to use weka or deeplearning4j as the core library to wrap my
 library. However the use of a 3rd party library is a matter of discussion to list out the pros and cons.
-In my view, deeplearning4j would be more helpful as deeplearning uses are more diverse than just simple
-ML algorithms. Detailed working is described in development document.
-
+In my view, deeplearning4j would be more helpful as deeplearning uses are more diverse and powerful than directly applying ML algorithms. Detailed working is described in development document.
 
 ###Why you are qualified for work
 I got started with ML few months back. I wrote few tutorials [here](https://github.com/kaichogami/machine_learning/tree/master/linear_regression).
@@ -36,7 +28,9 @@ Wrapper of weka/deeplearning4j for processing with tutorials on basics of machin
 will be neatly handled by [DataVec](https://deeplearning4j.org/datavec). Therefore one could potentially do
 (python syntax)
 
-`X = Datacsv("xyz.csv")`
+```
+X = Datacsv("xyz.csv")
+```
 
 Then initialize neural network by
 ```
@@ -59,8 +53,10 @@ def draw():
     change(x)
 
 def change(x):
-    while x<out.length:
+    if x < x.length:
         x += 1
+    else:
+        noloop()
 ```
 
 This is an oversimplification of actual code(I use python generally). Note that by wrapping we will limit
@@ -71,4 +67,4 @@ integration in this project.
 Since its beginning processing has grown tremendously with its libraries introducing new functionalities to be
 used with processing visualizing capabilities. ML integration will complement well with existing processing
 libraries, such as signals, video, sound to create professional, educational tools with the learning power
-of neural networks. Learning AI for games, sound classification, video/image classification and much more!
+of neural networks. Learning AI for games, sound classification, video/image classification, gesture recognition, automated car simulation, text classification, NLP.. possibilities are only limited to imagination. 
